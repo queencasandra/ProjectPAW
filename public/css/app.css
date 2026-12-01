@@ -1,0 +1,32 @@
+/* FILKOM UB Color Variables & Custom Styles */
+:root {
+    --filkom-blue: #1d4f9f;
+    --filkom-dark: #0f2e63;
+    --filkom-orange: #f47b20;
+    --filkom-bg: #f3f6fc;
+}
+
+body {
+    background-color: var(--filkom-bg);
+    color: #1e293b;
+}
+
+.bara-img {
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    background: transparent !important;
+}
+
+.bara-img:hover {
+    transform: scale(1.08) rotate(-3deg);
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+}
+
+.bara-float {
+    animation: float 4s ease-in-out infinite;
+    background: transparent !important;
+}
